@@ -16,7 +16,7 @@ binanceDexNodeApi = BinanceDexApiClientFactory.newInstance().newNodeRpcClient();
 ```
 ## Query Info
 ### Get Account Info
-This function will query `/abci_query?path=%22/store/acc/key%22` rpc endpoint with input
+This function will query `/abci_query` rpc endpoint with input
 ```java
 String address = "tbnb16hywxpvvkaz6cecjz89mf2w0da3vfeg6z6yky2";
 Account account = binanceDexNodeApi.getAccount(address);
