@@ -37,3 +37,46 @@ This function will query `/tx_search` rpc endpoint with indexer of `tx.height`
 Long height = 7794210L;
 List<Transaction> transactions = binanceDexNodeApi.getBlockTransactions(height);
 ```
+## Broadcast Transaction
+
+### Commit Transactions
+
+This function will post transactions to `/broadcast_tx_commi` rpc endpoint
+1. Transfer in a synchronized manner
+```java
+//prepare transaction
+String symbol = "BNB";
+Transfer transfer = new Transfer();
+transfer.setCoin(symbol);
+transfer.setFromAddress(wallet.getAddress());
+transfer.setToAddress("tbnb16hywxpvvkaz6cecjz89mf2w0da3vfeg6z6yky2");
+transfer.setAmount("1.1");
+TransactionOption options = new TransactionOption("test1gg", 1, null);
+//post transaction
+List<TransactionMetadata> resp = binanceDexNodeApi.transfer(transfer, wallet, options, true);
+```
+2. Multi-send  in a synchronized manner
+```java
+//prepare transaction
+
+List<Output> outputs = new ArrayList<>();
+
+List<OutputToken> outputTokens1 = new ArrayList<OutputToken>();
+outputTokens1.add(new OutputToken("BNB", "0.1"));
+outputTokens1.add(new OutputToken("XRP.B-585", "0.1"));
+Output o1 = new Output("tbnb1mrslq6lhglm3jp7pxzlk8u4549pmtp9sgvn2rc", outputTokens1);
+
+List<OutputToken> outputTokens2 = new ArrayList<OutputToken>();
+outputTokens2.add(new OutputToken("BNB", "0.1"));
+Output o2 = new Output("tbnb1sadf5e0gdpg757zefd6yru086cknjyttudg532", outputTokens2);
+
+outputs.add(o1);
+outputs.add(o2);
+
+MultiTransfer multiTransfer = new MultiTransfer(wallet.getAddress(), outputs);
+TransactionOption options = new TransactionOption("test", 1, null);
+
+//post transaction
+List<TransactionMetadata> resp = binanceDexNodeApi.multiTransfer(multiTransfer, wallet, options, true);
+
+```
