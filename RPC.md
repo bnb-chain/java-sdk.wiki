@@ -9,9 +9,14 @@
 
 ## Setup
 
-* Create Node RPC Client
+* Create Default Node RPC Client
 ```java
 binanceDexNodeApi = BinanceDexApiClientFactory.newInstance().newNodeRpcClient();
+```
+
+* Create Customized Node RPC Client
+```java
+binanceDexNodeApi = BinanceDexApiClientFactory.newInstance().newNodeRpcClient(baseUrl, hrp);
 ```
 ## Query Info
 ### Get Account Info
