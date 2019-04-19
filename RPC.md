@@ -3,6 +3,9 @@
   * [Get Account Info](#get-account-info)
   * [Get Node Info](#get-node-info)
   * [Query Transactions by Block](#query-transactions-by-block)
+  * [Query Blockmeta](#query-blockmeta)
+  * [Query Blockhash](#query-blockhash)
+  * [Query Transaction Hash](#query-transaction-hash)
 - [Post Transaction](#post-transaction)
   * [Broadcast Transactions in commit manner](#broadcast-transactions-in-commit-manner)
   * [Broadcast Transactions in sync manner](#broadcast-transactions-in-sync-manner)
@@ -40,6 +43,24 @@ This function will query `/tx_search` rpc endpoint with indexer of `tx.height`
 ```java
 Long height = 7794210L;
 List<Transaction> transactions = binanceDexNodeApi.getBlockTransactions(height);
+```
+
+### Query Blockmeta
+This function will query `/block` rpc endpoint
+```java
+BlockMeta blockMeta = binanceDexNodeApi.getBlockMetaByHeight(8454149L);
+```
+
+### Query Blockhash
+This function will query `/tx` rpc endpoint
+```java
+BlockMeta blockMeta = binanceDexNodeApi.getBlockMetaByHash("6FACD5586859B67AD5B5BABF0A0DC971AF91215DEBB9EF3D2F3847E4D2D97DDD");
+```
+
+### Query Transaction Hash
+This function will query `/block_by_hash` rpc endpoint
+```java
+Transaction transaction = binanceDexNodeApi.getTransaction("9A4EFAEAC70A9115AD88B540FED7515D5DDBECF2BB19C0A7CBDC4E3F5053ECB8");
 ```
 ## Post Transaction
 
