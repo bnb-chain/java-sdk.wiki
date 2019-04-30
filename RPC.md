@@ -45,6 +45,26 @@ Long height = 7794210L;
 List<Transaction> transactions = binanceDexNodeApi.getBlockTransactions(height);
 ```
 
+You can get the type of a transaction, 
+```java
+String type = transactions.get(0).getTxType()
+```
+The following types are supported:
+* NEW_ORDER
+* CANCEL_ORDER
+* FREEZE_TOKEN,
+* UNFREEZE_TOKEN,
+* TRANSFER,
+* VOTE,
+* ISSUE,
+* BURN,
+* MINT
+* SUBMIT_PROPOSAL
+
+
+
+
+
 ### Query Blockmeta
 This function will query `/block` rpc endpoint
 ```java
