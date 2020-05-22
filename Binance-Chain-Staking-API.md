@@ -102,7 +102,7 @@ This function will return the delegation amount of a delegator on all the valida
 
 ```
 
-### Query Redelegation
+### Query Redelegation by delegator
 This function will return the redelegation amounts of a delegator on a validator
 ```java
         SideChainRedelegation redelegation = nodeClient.getSideChainRedelegation(SideChainIds.RIALTO, wallet.getAddress(), jackValidator, roseValidator);
@@ -118,7 +118,7 @@ This function will return the redelegation amounts of a delegator on all the val
 
 ```
 
-### Query Unbonding Delegation
+### Query Unbonding Delegation by delegator
 This function will return the unbonding delegation amount of a delegator on a validator
 ```java
         UnBondingDelegation unBondingDelegation = nodeClient.getSideChainUnBondingDelegation(SideChainIds.RIALTO, wallet.getAddress(), jackValidator);
@@ -130,4 +130,43 @@ This function will return the unbonding delegation amounts of a delegator on all
 ```java
         List<UnBondingDelegation> unBondingDelegations = nodeClient.getSideChainUnBondingDelegations(SideChainIds.RIALTO, wallet.getAddress());
 
+```
+### Query Unbonding Delegation by validator
+This function will return the unbonding delegation amount of a validator
+```java
+        List<UnBondingDelegation> unBondingDelegations = nodeClient.getSideChainUnBondingDelegationsByValidator(SideChainIds.RIALTO, jackValidator);
+
+```
+
+### Query Redelegation by a validator
+This function will return the redelegation amounts of a validator
+```java
+        List<SideChainRedelegation> redelegations = nodeClient.getSideChainRedelegationsByValidator(SideChainIds.RIALTO, jackValidator);
+
+```
+
+## Query Binding Pool Info
+
+This function will return the binding status
+```java
+Pool{
+    private long looseTokens;
+
+    private long bondedTokens;
+
+}
+```
+```java
+        Pool pool = nodeClient.getSideChainPool(SideChainIds.RIALTO);
+```
+
+### Query Validator Count
+
+This function will return the total validator count.
+
+#### Parameters
+* sideChainId **string** , "rialto" for current testnet
+* jailInvolved **bool**, if true, it will return the total validator count(unjailed and jailed); if false, it will return the unjailed validator count.
+```java
+        long count = nodeClient.getAllSideChainValidatorsCount(SideChainIds.RIALTO, false);
 ```
