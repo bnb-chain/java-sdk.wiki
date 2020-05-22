@@ -1,3 +1,28 @@
+- [Release](#release)
+- [Create and Post Transaction](#create-and-post-transaction)
+  * [Create Validator](#create-validator)
+  * [Edit SideChain Validator](#edit-sidechain-validator)
+  * [Delegate BNB](#delegate-bnb)
+  * [Redelegate](#redelegate)
+  * [Unbond](#unbond)
+
+- [Query Staking Info](#query-staking-info)
+  * [Get Validator Info](#get-validator-info)
+  * [Query Top Validators](#query-top-validators)
+  * [Query Delegation](#query-delegation)
+  * [Query Delegations](#query-delegations)
+  * [Query Redelegation by delegator](#query-redelegation-by-delegator)
+  * [Query Redelegations](#query-redelegations)
+  * [Query Unbonding Delegation by delegator](#query-unbonding-delegation-by-delegator)
+  * [Query Unbonding Delegations](#query-unbonding-delegations)
+  * [Query Unbonding Delegation by validator](#query-unbonding-delegation-by-validator)
+  * [Query Redelegation by a validator](#query-redelegation-by-a-validator)
+  * [Query Binding Pool Info](#query-binding-pool-info)
+  * [Query Validator Count](#query-validator-count)
+
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
+
 ## Release 
 
 <https://github.com/binance-chain/java-sdk/tree/bsc_support>
