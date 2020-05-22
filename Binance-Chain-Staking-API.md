@@ -117,3 +117,17 @@ This function will return the redelegation amounts of a delegator on all the val
         List<SideChainRedelegation> redelegations = nodeClient.getSideChainRedelegations(SideChainIds.RIALTO, wallet.getAddress());
 
 ```
+
+### Query Unbonding Delegation
+This function will return the unbonding delegation amount of a delegator on a validator
+```java
+        UnBondingDelegation unBondingDelegation = nodeClient.getSideChainUnBondingDelegation(SideChainIds.RIALTO, wallet.getAddress(), jackValidator);
+
+```
+
+### Query Unbonding Delegations
+This function will return the unbonding delegation amounts of a delegator on all the validators
+```java
+        List<UnBondingDelegation> unBondingDelegations = nodeClient.getSideChainUnBondingDelegations(SideChainIds.RIALTO, wallet.getAddress());
+
+```
