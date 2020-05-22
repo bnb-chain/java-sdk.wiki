@@ -80,3 +80,24 @@ This function will query `/abci_query` RPC endpoint with the input of `/stake` a
         SideChainValidator validator = nodeClient.getSideChainValidator(SideChainIds.RIALTO, jackValidator);
 ```
 
+### Query Top Validators
+This function will return the top validators
+
+```java
+        List<SideChainValidator> validators = nodeClient.getSideChainTopValidators(SideChainIds.RIALTO, 5);
+```
+
+### Query Delegation
+This function will return the delegation amount of a delegator on a validator
+```java
+        SideChainDelegation delegation = nodeClient.getSideChainDelegation(SideChainIds.RIALTO, wallet.getAddress(), roseValidator);
+
+```
+### Query Delegations
+
+This function will return the delegation amount of a delegator on all the validators
+
+```java
+        List<SideChainDelegation> delegations = nodeClient.getSideChainDelegations(SideChainIds.RIALTO, wallet.getAddress());
+
+```
