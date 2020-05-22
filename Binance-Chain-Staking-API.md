@@ -101,3 +101,19 @@ This function will return the delegation amount of a delegator on all the valida
         List<SideChainDelegation> delegations = nodeClient.getSideChainDelegations(SideChainIds.RIALTO, wallet.getAddress());
 
 ```
+
+### Query Redelegation
+This function will return the redelegation amounts of a delegator on a validator
+```java
+        SideChainRedelegation redelegation = nodeClient.getSideChainRedelegation(SideChainIds.RIALTO, wallet.getAddress(), jackValidator, roseValidator);
+
+```
+
+### Query Redelegations
+
+This function will return the redelegation amounts of a delegator on all the validators
+
+```java
+        List<SideChainRedelegation> redelegations = nodeClient.getSideChainRedelegations(SideChainIds.RIALTO, wallet.getAddress());
+
+```
