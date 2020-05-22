@@ -64,3 +64,19 @@ Broadcast a  `redelegate` transaction in sync manner
 ```java
         List<TransactionMetadata> transactionMetadatas = nodeClient.sideChainRedelagate(redelegate, wallet, createTransactionOptionForTest(), true);
 ```
+
+### Unbond
+
+Broadcast a `unbond` transaction in sync manner
+```java
+        List<TransactionMetadata> transactionMetadatas = nodeClient.sideChainUnbond(sideChainUndelegate, wallet, createTransactionOptionForTest(), true);
+```
+## Query Staking Info
+
+### Get Validator Info
+
+This function will query `/abci_query` RPC endpoint with the input of `/stake` and the key of validator's public key
+```java
+        SideChainValidator validator = nodeClient.getSideChainValidator(SideChainIds.RIALTO, jackValidator);
+```
+
