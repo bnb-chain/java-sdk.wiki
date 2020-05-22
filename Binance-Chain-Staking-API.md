@@ -43,8 +43,15 @@ Broadcast a `create validator` transaction in sync manner
 ```
 
 ### Edit SideChain Validator
-Broadcast a  `create validator` transaction
+Broadcast a  `create validator` transaction in sync manner
+
 ```java
         List<TransactionMetadata> transactionMetadatas = nodeClient.editSideChainValidator(editSideChainValidator, wallet, createTransactionOptionForTest(), true);
+
+```
+### Delegate BNB
+
+```java
+        List<TransactionMetadata> transactionMetadatas = nodeClient.sideChainDelegate(sideChainDelegate, wallet, createTransactionOptionForTest(), true);
 
 ```
