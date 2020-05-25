@@ -20,8 +20,6 @@
   * [Query Binding Pool Info](#query-binding-pool-info)
   * [Query Validator Count](#query-validator-count)
 
-<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
-
 
 ## Release 
 
