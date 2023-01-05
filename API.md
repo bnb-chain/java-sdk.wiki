@@ -1,4 +1,4 @@
-# Binance Chain Java SDK Usage Example
+# BNB Beacon Chain Java SDK Usage Example
 
   * [Create & Post Transaction](#create---post-transaction)
     + [1. Broadcast Trade](#1-broadcast-trade)
